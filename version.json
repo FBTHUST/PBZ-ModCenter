@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "product": "PBZ_MOD",
+  "build": 10000,
+  "version": "1.0.0",
+  "enabled": false,
+  "releaseDate": "2026-12-20",
+  "title": {
+    "zh": "终末地角色与武器",
+    "en": "Endfield characters and weapons"
+  },
+  "changes": {
+    "zh": [
+      "新增终末地角色卡和武器外观。"
+    ],
+    "en": [
+      "Added Endfield character cards and weapon appearances."
+    ]
+  },
+  "channels": []
+}
