@@ -10,6 +10,12 @@
 
 [更新站点](https://fbthust.github.io/PBZ-ModCenter/) · [查看版本清单](./version.json) · [English ↓](#en)
 
+### 1.0.1 · 2026-12-26 · Build 10001
+
+新增聂菲斯、莱西娅、艾维文娜三张角色卡、艾维文娜中文语音包和四款武器外观。修复部分武器的异常吸附，优化角色材质，并开放自定义渲染设置。
+
+升级时请同时更新 `ProjectPBZ` 和 `platform`，不要漏装新增的 `PBZRuntimeBridge`。[查看完整更新日志和武器对应表](./CHANGELOG.md#zh-cn)
+
 ### 游戏内功能
 
 | 功能 | 可以做什么 |
@@ -40,6 +46,12 @@
 Switch characters, pair them with weapon skins and voice packs, or capture a moment in combat with Photo Mode. This repository hosts **update information for the complete PBZ MOD package**. It does not contain the game, mod installers, or project source code.
 
 [Update site](https://fbthust.github.io/PBZ-ModCenter/) · [Version manifest](./version.json) · [简体中文 ↑](#zh-cn)
+
+### 1.0.1 · 2026-12-26 · Build 10001
+
+This update adds three character cards, a Chinese voice pack and four weapon skins. It also fixes unintended weapon snapping, optimizes character materials and adds customizable rendering settings.
+
+Update both `ProjectPBZ` and `platform` to include the new `PBZRuntimeBridge` module. [Read the full changelog and weapon compatibility table](./CHANGELOG.md#en)
 
 ### In-game features
 

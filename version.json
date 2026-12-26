@@ -1,20 +1,28 @@
 {
   "schema": 1,
   "product": "PBZ_MOD",
-  "build": 10000,
-  "version": "1.0.0",
+  "build": 10001,
+  "version": "1.0.1",
   "enabled": false,
-  "releaseDate": "2026-12-20",
+  "releaseDate": "2026-12-26",
   "title": {
-    "zh": "终末地角色与武器",
-    "en": "Endfield characters and weapons"
+    "zh": "角色与武器更新 · 渲染优化",
+    "en": "New characters, weapon skins and rendering options"
   },
   "changes": {
     "zh": [
-      "新增终末地角色卡和武器外观。"
+      "新增聂菲斯、莱西娅、艾维文娜三张角色卡，并加入艾维文娜中文语音包。",
+      "新增武器外观：唤月 / 聚合工业（乱莺铸魂）、唤月（乱莺）、宏愿（紫冥剑）、青霆剑（天玄青铜剑）。",
+      "调整部分武器的握持 IK，让手掌更贴合握柄，修复武器异常吸附。",
+      "优化角色材质，提升部分场景的帧率。在「设置」的「渲染设置」中可选择预设或自定义参数。",
+      "统一处理妙手飞刀、幻影角色和召唤武器的外观显示。更新时请一并安装 PBZRuntimeBridge。"
     ],
     "en": [
-      "Added Endfield character cards and weapon appearances."
+      "Added character cards for 聂菲斯, 莱西娅 and 艾维文娜, plus a Chinese voice pack for 艾维文娜.",
+      "Added four skins (base weapons in parentheses): 唤月 / 聚合工业 (乱莺铸魂), 唤月 (乱莺), 宏愿 (紫冥剑) and 青霆剑 (天玄青铜剑).",
+      "Adjusted hand IK for a more natural grip and fixed unintended weapon snapping.",
+      "Optimized character materials to improve frame rates in some scenes. Choose a preset or customize rendering under Settings.",
+      "Thrown daggers, phantoms and summoned weapons now share a visual update system. Include PBZRuntimeBridge when upgrading."
     ]
   },
   "channels": []
