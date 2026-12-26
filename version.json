@@ -3,7 +3,7 @@
   "product": "PBZ_MOD",
   "build": 10001,
   "version": "1.0.1",
-  "enabled": false,
+  "enabled": true,
   "releaseDate": "2026-12-26",
   "title": {
     "zh": "角色与武器更新 · 渲染优化",
