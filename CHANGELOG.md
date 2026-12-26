@@ -24,6 +24,8 @@
 | 宏愿 | 紫冥剑 |
 | 青霆剑 | 天玄青铜剑 |
 
+**获取整包**：[新手盒子](https://www.wclbox.com/games/212/modSearchItem/1328087) · [玩家动力](https://www.wanjiadongli.com/mods/358857) · [Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2100)
+
 **从 1.0.0 升级**：退出游戏和语音播放器，备份自定义音乐。把整包内 `PBZ` 下的 `ProjectPBZ` 和 `platform` 一并合入游戏根目录。若曾安装独立测试模块 `PBZLyciaDaggerFlight`、`PBZPhantomBody` 或 `PBZSummonVisuals`，请先停用它们，避免与新模块重复运行。
 
 ### 1.0.0 · 2026-12-20 · Build 10000
@@ -53,6 +55,8 @@ Enable a skin in **Weapons**, then equip the matching base weapon. The table use
 | 唤月 | 乱莺 |
 | 宏愿 | 紫冥剑 |
 | 青霆剑 | 天玄青铜剑 |
+
+**Get the full package:** [ModBox](https://www.wclbox.com/games/212/modSearchItem/1328087) · [PlayerPower](https://www.wanjiadongli.com/mods/358857) · [Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2100)
 
 **Upgrading from 1.0.0:** Close the game and voice player, then back up your custom music. Merge both `ProjectPBZ` and `platform` from the package’s `PBZ` folder into the game root. If you tested the standalone `PBZLyciaDaggerFlight`, `PBZPhantomBody` or `PBZSummonVisuals` modules, disable them before using the new bridge.
 

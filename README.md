@@ -16,6 +16,8 @@
 
 升级时请同时更新 `ProjectPBZ` 和 `platform`，不要漏装新增的 `PBZRuntimeBridge`。[查看完整更新日志和武器对应表](./CHANGELOG.md#zh-cn)
 
+**获取整包**：[新手盒子](https://www.wclbox.com/games/212/modSearchItem/1328087) · [玩家动力](https://www.wanjiadongli.com/mods/358857) · [Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2100)
+
 ### 游戏内功能
 
 | 功能 | 可以做什么 |
@@ -52,6 +54,8 @@ Switch characters, pair them with weapon skins and voice packs, or capture a mom
 This update adds three character cards, a Chinese voice pack and four weapon skins. It also fixes unintended weapon snapping, optimizes character materials and adds customizable rendering settings.
 
 Update both `ProjectPBZ` and `platform` to include the new `PBZRuntimeBridge` module. [Read the full changelog and weapon compatibility table](./CHANGELOG.md#en)
+
+**Get the full package:** [ModBox](https://www.wclbox.com/games/212/modSearchItem/1328087) · [PlayerPower](https://www.wanjiadongli.com/mods/358857) · [Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2100)
 
 ### In-game features
 

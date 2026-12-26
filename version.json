@@ -25,5 +25,9 @@
       "Thrown daggers, phantoms and summoned weapons now share a visual update system. Include PBZRuntimeBridge when upgrading."
     ]
   },
-  "channels": []
+  "channels": [
+    "ModBox",
+    "PlayerPower",
+    "NexusMods"
+  ]
 }
